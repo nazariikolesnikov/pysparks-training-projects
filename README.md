@@ -1,1 +1,1 @@
-# pysparks-training-projects
+# PySparks (Training Projects)
